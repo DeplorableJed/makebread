@@ -34,3 +34,14 @@ docker build -t makebread . && docker run -p 8080:8080 makebread
 ```
 
 Or simply open `index.html` in a browser.
+
+## Pages
+
+| URL | File | What it is |
+|---|---|---|
+| `/` | `index.html` | Homepage |
+| `/trump-accounts/` | `trump-accounts/index.html` | Parent landing page: "Toys Break. Stocks Grow." — what a Trump Account is, benefits, 4-step setup, pledges, donate |
+| `/flyer/` | `flyer/index.html` | Grow Your Dough donor flyer with giving buttons and PDF download |
+
+Each page has its own link-preview image in `assets/` (`trump-accounts-share.png`, `flyer-share.png`), shown when the link is texted or posted.
+New top-level folders must also be added to the `Dockerfile` (`COPY <folder> /srv/<folder>`).
